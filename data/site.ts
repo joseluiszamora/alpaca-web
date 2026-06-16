@@ -8,11 +8,11 @@ export const site = {
 };
 
 export const navigation = [
-  { name: "Shop", href: "/shop" },
-  { name: "Throws", href: "/shop?category=Throws" },
-  { name: "Blankets", href: "/shop?category=Blankets" },
-  { name: "Scarves", href: "/shop?category=Scarves" },
-  { name: "Our Story", href: "/our-story" },
-  { name: "Artisans", href: "/artisans" },
-  { name: "Trade", href: "/trade" }
+  { key: "shop", href: "/shop" },
+  { key: "throws", href: "/shop?category=Throws" },
+  { key: "blankets", href: "/shop?category=Blankets" },
+  { key: "scarves", href: "/shop?category=Scarves" },
+  { key: "story", href: "/our-story" },
+  { key: "artisans", href: "/artisans" },
+  { key: "trade", href: "/trade" }
 ];

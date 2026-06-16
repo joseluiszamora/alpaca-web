@@ -1,14 +1,33 @@
 import type { Product } from "@/data/products";
+import type { Locale } from "@/i18n/routing";
 
-export function ProductDetailsAccordion({ product }: { product: Product }) {
+type DetailLabels = {
+  measurements: string;
+  materials: string;
+  origin: string;
+  timeToMake: string;
+  care: string;
+  weight: string;
+  shipping: string;
+};
+
+export function ProductDetailsAccordion({
+  product,
+  locale,
+  labels
+}: {
+  product: Product;
+  locale: Locale;
+  labels: DetailLabels;
+}) {
   const details = [
-    ["Measurements", product.measurements],
-    ["Materials", product.composition],
-    ["Origin", `${product.originRegion}, ${product.originCountry}`],
-    ["Time to Make", product.timeToMake],
-    ["Care", product.careInstructions.join(" ")],
-    ["Weight", product.weight],
-    ["Shipping", product.shippingInfo]
+    [labels.measurements, product.measurements[locale]],
+    [labels.materials, product.composition[locale]],
+    [labels.origin, `${product.originRegion[locale]}, ${product.originCountry[locale]}`],
+    [labels.timeToMake, product.timeToMake[locale]],
+    [labels.care, product.careInstructions[locale].join(" ")],
+    [labels.weight, product.weight[locale]],
+    [labels.shipping, product.shippingInfo[locale]]
   ];
 
   return (

@@ -1,21 +1,23 @@
-import Link from "next/link";
+import { useTranslations } from "next-intl";
 import { site } from "@/data/site";
+import { Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 
 const groups = [
   {
-    title: "Shop",
+    titleKey: "shop",
     links: ["Throws", "Blankets", "Scarves", "New Arrivals", "Best Sellers"]
   },
   {
-    title: "About",
+    titleKey: "about",
     links: ["Our Story", "Artisans", "Materials", "Bolivia"]
   },
   {
-    title: "Help",
+    titleKey: "help",
     links: ["Shipping", "Returns", "FAQ", "Contact"]
   },
   {
-    title: "Trade",
+    titleKey: "trade",
     links: ["Wholesale", "Interior Designers", "Corporate Gifts"]
   }
 ];
@@ -34,7 +36,48 @@ function linkFor(label: string) {
   return `/${slug}`;
 }
 
-export function Footer() {
+const linkLabels: Record<Locale, Record<string, string>> = {
+  en: {
+    Throws: "Throws",
+    Blankets: "Blankets",
+    Scarves: "Scarves",
+    "New Arrivals": "New Arrivals",
+    "Best Sellers": "Best Sellers",
+    "Our Story": "Our Story",
+    Artisans: "Artisans",
+    Materials: "Materials",
+    Bolivia: "Bolivia",
+    Shipping: "Shipping",
+    Returns: "Returns",
+    FAQ: "FAQ",
+    Contact: "Contact",
+    Wholesale: "Wholesale",
+    "Interior Designers": "Interior Designers",
+    "Corporate Gifts": "Corporate Gifts"
+  },
+  es: {
+    Throws: "Mantas",
+    Blankets: "Frazadas",
+    Scarves: "Chalinas",
+    "New Arrivals": "Novedades",
+    "Best Sellers": "Más vendidos",
+    "Our Story": "Nuestra historia",
+    Artisans: "Artesanos",
+    Materials: "Materiales",
+    Bolivia: "Bolivia",
+    Shipping: "Envíos",
+    Returns: "Devoluciones",
+    FAQ: "FAQ",
+    Contact: "Contacto",
+    Wholesale: "Mayoristas",
+    "Interior Designers": "Interioristas",
+    "Corporate Gifts": "Regalos corporativos"
+  }
+};
+
+export function Footer({ locale }: { locale: Locale }) {
+  const t = useTranslations("Footer");
+
   return (
     <footer className="bg-charcoal text-cream">
       <div className="container-page grid gap-12 py-14 lg:grid-cols-[1.25fr_2fr]">
@@ -43,8 +86,7 @@ export function Footer() {
             {site.name}
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-7 text-cream/75">
-            Premium alpaca textiles crafted in small batches by Bolivian makers for homes
-            around the world.
+            {t("tagline")}
           </p>
           <div className="mt-7 flex flex-wrap gap-4 text-sm text-cream/80">
             <a href="https://instagram.com" aria-label="Instagram">
@@ -63,15 +105,15 @@ export function Footer() {
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {groups.map((group) => (
-            <div key={group.title}>
+            <div key={group.titleKey}>
               <h2 className="text-sm font-semibold uppercase tracking-[0.12em] text-sand">
-                {group.title}
+                {t(group.titleKey)}
               </h2>
               <ul className="mt-4 grid gap-3 text-sm text-cream/75">
                 {group.links.map((link) => (
                   <li key={link}>
                     <Link href={linkFor(link)} className="hover:text-cream">
-                      {link}
+                      {linkLabels[locale][link]}
                     </Link>
                   </li>
                 ))}
@@ -82,11 +124,11 @@ export function Footer() {
       </div>
       <div className="border-t border-cream/10">
         <div className="container-page flex flex-col gap-4 py-6 text-xs text-cream/60 md:flex-row md:items-center md:justify-between">
-          <p>© 2026 {site.name}. All rights reserved.</p>
+          <p>© 2026 {site.name}. {t("rights")}</p>
           <div className="flex gap-5">
-            <Link href="/privacy">Privacy Policy</Link>
-            <Link href="/terms">Terms</Link>
-            <Link href="/accessibility">Accessibility</Link>
+            <Link href="/privacy">{t("privacy")}</Link>
+            <Link href="/terms">{t("terms")}</Link>
+            <Link href="/accessibility">{t("accessibility")}</Link>
           </div>
         </div>
       </div>

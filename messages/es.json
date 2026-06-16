@@ -1,0 +1,186 @@
+{
+  "Announcement": {
+    "text": "Tejidos en Bolivia. Envíos internacionales en lotes limitados de alpaca."
+  },
+  "Language": {
+    "label": "Idioma",
+    "es": "ES",
+    "en": "EN"
+  },
+  "Navigation": {
+    "shop": "Tienda",
+    "throws": "Mantas",
+    "blankets": "Frazadas",
+    "scarves": "Chalinas",
+    "story": "Nuestra historia",
+    "artisans": "Artesanos",
+    "trade": "Mayoristas",
+    "search": "Buscar",
+    "cart": "Carrito",
+    "openMenu": "Abrir menú de navegación",
+    "close": "Cerrar"
+  },
+  "Home": {
+    "metaTitle": "Textiles premium de alpaca hechos en Bolivia",
+    "metaDescription": "Compra mantas, frazadas y accesorios premium de alpaca elaborados en pequeños lotes por artesanos bolivianos.",
+    "heroEyebrow": "Calidez natural. Oficio andino. Hecho para durar.",
+    "heroTitle": "Mantas de alpaca hechas en Bolivia.",
+    "heroSubtitle": "Textiles de lujo elaborados por artesanos bolivianos con fibra natural de alpaca, tradición andina y acabados pensados para durar.",
+    "primaryCta": "Ver colección",
+    "secondaryCta": "Nuestra historia",
+    "categoryEyebrow": "Comprar por categoría",
+    "categoryTitle": "Lujo sereno para cada espacio.",
+    "categoryIntro": "Nuestras piezas de alpaca se elaboran lentamente, en lotes limitados, con fibras naturales suaves y técnicas textiles tradicionales.",
+    "featuredEyebrow": "Colección destacada",
+    "featuredTitle": "Hecho con calma. Hecho para conservar.",
+    "storyEyebrow": "Desde Bolivia",
+    "storyTitle": "Del altiplano boliviano a hogares alrededor del mundo.",
+    "storyBody": "Nuestros textiles nacen en los Andes, donde la fibra de alpaca ha sido valorada durante generaciones. Cada pieza se teje en pequeños lotes por artesanos especializados, preservando técnicas tradicionales para crear textiles atemporales.",
+    "storyCta": "Conoce a los artesanos",
+    "materialEyebrow": "¿Por qué alpaca?",
+    "materialTitle": "Suavidad con carácter.",
+    "materialBody": "La alpaca es apreciada por su calidez natural, tacto ligero y textura refinada. Permite crear piezas generosas sin sentirse pesadas.",
+    "originEyebrow": "Origen",
+    "originTitle": "Tejido por manos expertas, marcado por su lugar.",
+    "originBody": "Tejida por artesanos especializados en pequeños lotes, cada pieza conserva la calidez, paciencia y textura de los Andes.",
+    "originCta": "Explorar el origen"
+  },
+  "Newsletter": {
+    "eyebrow": "Lanzamientos privados",
+    "title": "Sé el primero en saber.",
+    "body": "Recibe acceso anticipado a colecciones limitadas de alpaca, historias de artesanos y lanzamientos privados.",
+    "email": "Correo electrónico",
+    "button": "Suscribirme"
+  },
+  "Trust": {
+    "items": ["Pago seguro", "Envíos internacionales", "Abastecimiento responsable", "Producción en pequeños lotes", "Fibra natural de alpaca", "Soporte cercano"]
+  },
+  "Footer": {
+    "tagline": "Textiles premium de alpaca elaborados en pequeños lotes por artesanos bolivianos para hogares alrededor del mundo.",
+    "shop": "Tienda",
+    "about": "Acerca de",
+    "help": "Ayuda",
+    "trade": "Mayoristas",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "accessibility": "Accesibilidad"
+  },
+  "Shop": {
+    "metaTitle": "Comprar mantas, frazadas y chalinas de alpaca",
+    "metaDescription": "Explora mantas, frazadas, chalinas y ediciones limitadas de alpaca elaboradas en Bolivia.",
+    "eyebrow": "Tienda",
+    "title": "Piezas de alpaca para hogares con intención.",
+    "body": "Mantas, frazadas y accesorios premium tejidos en pequeños lotes por artesanos bolivianos.",
+    "filters": "Filtros",
+    "pieces": "{count} piezas",
+    "sort": "Ordenar"
+  },
+  "Product": {
+    "color": "Color",
+    "quantity": "Cantidad",
+    "addToCart": "Agregar al carrito",
+    "story": "Historia",
+    "storyTitle": "Un textil con origen.",
+    "details": "Detalles",
+    "detailsTitle": "Medidas, materiales y cuidado.",
+    "artisan": "Sobre el artesano",
+    "artisanBody": "Tejido en Bolivia por artesanos textiles andinos. Nuestros talleres aliados producen en pequeños lotes, manteniendo un proceso paciente, práctico y conectado con el material.",
+    "artisanCta": "Perfiles de artesanos",
+    "recommended": "Piezas recomendadas",
+    "labels": {
+      "measurements": "Medidas",
+      "materials": "Materiales",
+      "origin": "Origen",
+      "timeToMake": "Tiempo de elaboración",
+      "care": "Cuidado",
+      "weight": "Peso",
+      "shipping": "Envío"
+    }
+  },
+  "Pages": {
+    "story": {
+      "metaTitle": "Nuestra historia",
+      "metaDescription": "Llevamos la artesanía boliviana en alpaca al mundo a través de textiles premium en pequeños lotes.",
+      "eyebrow": "Nuestra historia",
+      "title": "Llevamos la artesanía boliviana en alpaca al mundo.",
+      "body": "Estamos construyendo una casa para textiles andinos refinados: cálida, intencional y arraigada en Bolivia, sin convertir el oficio en souvenir.",
+      "commitmentTitle": "Nuestro compromiso es simple.",
+      "commitmentBody": "Trabajamos hacia relaciones directas con talleres, abastecimiento responsable y educación clara sobre cada producto. No usamos certificaciones que no tenemos; explicamos materiales, origen y proceso con precisión.",
+      "cta": "Ver colección"
+    },
+    "artisans": {
+      "metaTitle": "Artesanos",
+      "metaDescription": "Conoce a los artesanos bolivianos y pequeños talleres detrás de nuestros textiles de alpaca.",
+      "eyebrow": "Artesanos",
+      "title": "Detrás de cada pieza hay una mano experta, un proceso paciente y una tradición que continúa."
+    },
+    "materials": {
+      "metaTitle": "Guía de materiales de alpaca",
+      "metaDescription": "Aprende por qué la fibra de alpaca es suave, cálida, respirable e ideal para textiles premium del hogar.",
+      "eyebrow": "Materiales",
+      "title": "Por qué la alpaca se siente suave, cálida y naturalmente lujosa.",
+      "body": "Educar sobre el material ayuda a entender cada pieza: en la mano, en el hogar y en su valor."
+    },
+    "trade": {
+      "metaTitle": "Mayoristas y trade",
+      "metaDescription": "Acceso trade para interioristas, tiendas boutique, hoteles y compradores de regalos corporativos.",
+      "eyebrow": "Mayoristas / Trade",
+      "title": "Textiles de alpaca para interiores, boutiques y regalos con intención.",
+      "body": "Atendemos a interioristas, tiendas boutique, hoteles y compradores corporativos con colecciones bolivianas de alpaca en pequeños lotes.",
+      "formTitle": "Solicitar acceso trade",
+      "formBody": "Cuéntanos sobre tu proyecto o tienda y el tipo de piezas que estás buscando."
+    },
+    "shipping": {
+      "metaTitle": "Envíos y devoluciones",
+      "metaDescription": "Información sobre envíos internacionales, impuestos, devoluciones y soporte para textiles bolivianos de alpaca.",
+      "eyebrow": "Ayuda",
+      "title": "Envíos y devoluciones"
+    },
+    "faq": {
+      "metaTitle": "Preguntas frecuentes",
+      "metaDescription": "Preguntas frecuentes sobre materiales de alpaca, cuidado, envíos y pedidos mayoristas.",
+      "eyebrow": "FAQ",
+      "title": "Preguntas antes de elegir una pieza."
+    },
+    "contact": {
+      "metaTitle": "Contacto",
+      "metaDescription": "Contacta a Casa Alpaca Bolivia para consultas de producto, envío, cuidado y pedidos trade.",
+      "eyebrow": "Contacto",
+      "title": "Estamos aquí para ayudarte con producto, cuidado y pedidos trade.",
+      "body": "Envíanos un mensaje y te ayudaremos con materiales, medidas, expectativas de envío o abastecimiento."
+    },
+    "privacy": {
+      "metaTitle": "Política de privacidad",
+      "metaDescription": "Información de privacidad para Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Política de privacidad",
+      "body": "Esta página está preparada como base para la política de privacidad de la tienda. Antes del lanzamiento, debe conectarse con las herramientas reales de checkout, analítica, email y soporte al cliente."
+    },
+    "terms": {
+      "metaTitle": "Términos",
+      "metaDescription": "Términos y condiciones para Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Términos",
+      "body": "Esta página está preparada como base para los términos finales de la tienda. Agrega políticas verificadas sobre pedidos, pagos, impuestos, devoluciones, disponibilidad y cuentas trade antes de aceptar pagos reales."
+    },
+    "accessibility": {
+      "metaTitle": "Accesibilidad",
+      "metaDescription": "Declaración de accesibilidad para Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Accesibilidad",
+      "body": "Buscamos una estructura semántica, contraste legible, navegación por teclado y etiquetas claras en formularios. Esta declaración debe revisarse antes del lanzamiento junto con una auditoría de accesibilidad."
+    }
+  },
+  "Forms": {
+    "name": "Nombre",
+    "company": "Empresa",
+    "email": "Correo",
+    "country": "País",
+    "message": "Mensaje",
+    "businessType": "Tipo de negocio",
+    "volume": "Volumen estimado",
+    "send": "Enviar mensaje",
+    "apply": "Solicitar acceso trade"
+  }
+}

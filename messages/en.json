@@ -1,0 +1,186 @@
+{
+  "Announcement": {
+    "text": "Handwoven in Bolivia. Shipped worldwide in limited alpaca batches."
+  },
+  "Language": {
+    "label": "Language",
+    "es": "ES",
+    "en": "EN"
+  },
+  "Navigation": {
+    "shop": "Shop",
+    "throws": "Throws",
+    "blankets": "Blankets",
+    "scarves": "Scarves",
+    "story": "Our Story",
+    "artisans": "Artisans",
+    "trade": "Trade",
+    "search": "Search",
+    "cart": "Cart",
+    "openMenu": "Open navigation menu",
+    "close": "Close"
+  },
+  "Home": {
+    "metaTitle": "Premium Alpaca Textiles from Bolivia",
+    "metaDescription": "Shop premium alpaca blankets, throws and accessories handcrafted in small batches by Bolivian artisans.",
+    "heroEyebrow": "Natural warmth. Andean craft. Made to last.",
+    "heroTitle": "Luxury alpaca blankets handcrafted in Bolivia.",
+    "heroSubtitle": "Premium alpaca textiles made by Bolivian artisans, blending natural softness, Andean heritage and timeless warmth for your home.",
+    "primaryCta": "Shop Alpaca Throws",
+    "secondaryCta": "Discover Our Story",
+    "categoryEyebrow": "Shop by category",
+    "categoryTitle": "Quiet luxury for every layer.",
+    "categoryIntro": "Our alpaca pieces are made slowly, in limited batches, using soft natural fibers and traditional weaving techniques.",
+    "featuredEyebrow": "Featured collection",
+    "featuredTitle": "Made slowly. Made to be kept.",
+    "storyEyebrow": "From Bolivia",
+    "storyTitle": "From the highlands of Bolivia to homes around the world.",
+    "storyBody": "Our textiles begin in the Andes, where alpaca fiber has been treasured for generations. Each piece is woven in small batches by skilled artisans, preserving traditional techniques while creating timeless pieces for modern homes.",
+    "storyCta": "Meet the Artisans",
+    "materialEyebrow": "Why alpaca?",
+    "materialTitle": "Softness with substance.",
+    "materialBody": "Alpaca is prized for its natural warmth, airy hand feel and refined texture. It creates pieces that feel generous without becoming heavy.",
+    "originEyebrow": "Origin",
+    "originTitle": "Woven by skilled hands, shaped by place.",
+    "originBody": "Woven by skilled artisans in small batches, each piece carries the warmth, patience and texture of the Andes.",
+    "originCta": "Explore the Origin"
+  },
+  "Newsletter": {
+    "eyebrow": "Private releases",
+    "title": "Be the first to know.",
+    "body": "Get early access to limited alpaca collections, artisan stories and private releases.",
+    "email": "Email address",
+    "button": "Sign Up"
+  },
+  "Trust": {
+    "items": ["Secure checkout", "Worldwide shipping", "Responsible sourcing", "Small-batch production", "Natural alpaca fiber", "Easy support"]
+  },
+  "Footer": {
+    "tagline": "Premium alpaca textiles crafted in small batches by Bolivian makers for homes around the world.",
+    "shop": "Shop",
+    "about": "About",
+    "help": "Help",
+    "trade": "Trade",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms",
+    "accessibility": "Accessibility"
+  },
+  "Shop": {
+    "metaTitle": "Shop Alpaca Throws, Blankets and Scarves",
+    "metaDescription": "Browse premium alpaca throws, bed blankets, scarves and limited editions handcrafted in Bolivia.",
+    "eyebrow": "Shop",
+    "title": "Alpaca pieces for thoughtful homes.",
+    "body": "Premium throws, blankets and accessories woven in small batches by Bolivian makers.",
+    "filters": "Filters",
+    "pieces": "{count} pieces",
+    "sort": "Sort"
+  },
+  "Product": {
+    "color": "Color",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "story": "Story",
+    "storyTitle": "A textile with place.",
+    "details": "Details",
+    "detailsTitle": "Measured, made and cared for.",
+    "artisan": "About the artisan",
+    "artisanBody": "Handwoven in Bolivia by Andean textile artisans. Our workshop partners produce in small batches, keeping the process patient, practical and closely connected to material.",
+    "artisanCta": "Artisan Profiles",
+    "recommended": "Recommended pieces",
+    "labels": {
+      "measurements": "Measurements",
+      "materials": "Materials",
+      "origin": "Origin",
+      "timeToMake": "Time to Make",
+      "care": "Care",
+      "weight": "Weight",
+      "shipping": "Shipping"
+    }
+  },
+  "Pages": {
+    "story": {
+      "metaTitle": "Our Story",
+      "metaDescription": "Bringing Bolivian alpaca craftsmanship to the world through premium small-batch textiles.",
+      "eyebrow": "Our Story",
+      "title": "Bringing Bolivian alpaca craftsmanship to the world.",
+      "body": "We are building a house for refined Andean textiles: warm, intentional and rooted in Bolivia without turning craft into a souvenir.",
+      "commitmentTitle": "Our commitment is simple.",
+      "commitmentBody": "We work toward direct artisan partnerships, responsible sourcing and careful product education. We do not claim certifications we do not hold; we explain materials, origin and process plainly.",
+      "cta": "Shop the Collection"
+    },
+    "artisans": {
+      "metaTitle": "Artisans",
+      "metaDescription": "Meet the Bolivian makers and small workshops behind our alpaca textiles.",
+      "eyebrow": "Artisans",
+      "title": "Behind every piece is a skilled hand, a patient process and a tradition carried forward."
+    },
+    "materials": {
+      "metaTitle": "Alpaca Materials Guide",
+      "metaDescription": "Learn why alpaca fiber is soft, warm, breathable and suited for premium home textiles.",
+      "eyebrow": "Materials",
+      "title": "Why alpaca feels soft, warm and quietly luxurious.",
+      "body": "Material education helps every piece make sense: in the hand, in the home and in the price."
+    },
+    "trade": {
+      "metaTitle": "Wholesale and Trade",
+      "metaDescription": "Trade access for interior designers, boutique stores, hotels and corporate gifting buyers.",
+      "eyebrow": "Wholesale / Trade",
+      "title": "Alpaca textiles for interiors, boutiques and considered gifting.",
+      "body": "We support interior designers, boutique retailers, hotels and corporate gifting buyers with small-batch Bolivian alpaca collections.",
+      "formTitle": "Apply for Trade Access",
+      "formBody": "Tell us about your project or store and the type of pieces you are sourcing."
+    },
+    "shipping": {
+      "metaTitle": "Shipping and Returns",
+      "metaDescription": "International shipping, duties, returns and support information for Bolivian alpaca textiles.",
+      "eyebrow": "Help",
+      "title": "Shipping & Returns"
+    },
+    "faq": {
+      "metaTitle": "FAQ",
+      "metaDescription": "Frequently asked questions about alpaca materials, care, shipping and trade orders.",
+      "eyebrow": "FAQ",
+      "title": "Questions before you choose a piece."
+    },
+    "contact": {
+      "metaTitle": "Contact",
+      "metaDescription": "Contact Casa Alpaca Bolivia for product, shipping, care and trade questions.",
+      "eyebrow": "Contact",
+      "title": "We are here for product, care and trade questions.",
+      "body": "Send a note and we will help with materials, sizing, shipping expectations or sourcing."
+    },
+    "privacy": {
+      "metaTitle": "Privacy Policy",
+      "metaDescription": "Privacy information for Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Privacy Policy",
+      "body": "This page is prepared as a placeholder for the store privacy policy. Before launch, connect it to the final checkout, analytics, email and customer support tools used by the business."
+    },
+    "terms": {
+      "metaTitle": "Terms",
+      "metaDescription": "Terms and conditions for Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Terms",
+      "body": "This page is prepared as a placeholder for final store terms. Add verified policies for orders, payments, taxes, duties, returns, product availability and trade accounts before accepting live payments."
+    },
+    "accessibility": {
+      "metaTitle": "Accessibility",
+      "metaDescription": "Accessibility statement for Casa Alpaca Bolivia.",
+      "eyebrow": "Legal",
+      "title": "Accessibility",
+      "body": "We aim for semantic structure, readable contrast, keyboard access and clear form labels. This statement should be reviewed before launch alongside an accessibility audit."
+    }
+  },
+  "Forms": {
+    "name": "Name",
+    "company": "Company",
+    "email": "Email",
+    "country": "Country",
+    "message": "Message",
+    "businessType": "Type of business",
+    "volume": "Estimated order volume",
+    "send": "Send Message",
+    "apply": "Apply for Trade Access"
+  }
+}

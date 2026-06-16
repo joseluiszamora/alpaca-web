@@ -1,13 +1,9 @@
-const badges = [
-  "Secure checkout",
-  "Worldwide shipping",
-  "Responsible sourcing",
-  "Small-batch production",
-  "Natural alpaca fiber",
-  "Easy support"
-];
+import { useTranslations } from "next-intl";
 
 export function TrustBadges() {
+  const t = useTranslations("Trust");
+  const badges = t.raw("items") as string[];
+
   return (
     <section className="bg-ivory py-12">
       <div className="container-page grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
